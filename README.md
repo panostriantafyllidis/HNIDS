@@ -13,6 +13,16 @@
 
 (made using https://www.patorjk.com/software/taag/)
 
+## Academic Attribution and Usage
+
+This repository contains the implementation developed as part of my M.Sc. dissertation, *Intrusion Detection on remoted systems* , at the University of Manchester, UK . September 2024.
+
+It is published for educational and research purposes.
+
+If you use, reference, or build upon this implementation in academic work, provide appropriate attribution to the original author and dissertation.
+
+Do not present this implementation, or substantial portions of it, as your own original work.
+
 ## Overview
 
 This project aims to develop a Hybrid Intrusion Detection System (HIDS) that combines the strengths of Signature-based IDS (SIDS) and Anomaly-based IDS (AIDS) to provide robust network security.
@@ -124,3 +134,5 @@ python -m src.sids.sids_main
 ```
 
 - Next step : Send some packets from a different device , using the rule-set in "src/sids/rules" as guidelines for known/unknown packet-creation variation limits
+
+
