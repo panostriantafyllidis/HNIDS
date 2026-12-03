@@ -15,7 +15,7 @@
 
 ## Academic Attribution and Usage
 
-This repository contains the implementation developed as part of my M.Sc. dissertation, *Intrusion Detection on remoted systems* , at the University of Manchester, UK . September 2024.
+This repository contains the implementation developed as part of my M.Sc. dissertation, *Intrusion Detection in a foreign domain* , at the University of Manchester, UK . September 2024.
 
 It is published for educational and research purposes.
 
