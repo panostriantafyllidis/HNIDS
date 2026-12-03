@@ -21,7 +21,7 @@ It is published for educational and research purposes.
 
 If you use, reference, or build upon this implementation in academic work, provide appropriate attribution to the original author and dissertation. Since this code is publicly shown, and AI tools exist, you *will* get flagged for plagiarism , if not properly referencing the source. 
 
-Do not present this implementation, or substantial portions of it, as your own original work. You have been warned :) 
+Do not submit this implementation, or substantial portions of it, as your own original work. Its public availability does not make it your original work, nor does it remove the obligation to acknowledge its source. You have been warned :) 
 
 Copyright (c) 2024 Panagiotis Triantafyllidis
 
