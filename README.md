@@ -19,7 +19,7 @@ This repository contains the implementation developed as part of my M.Sc. disser
 
 It is published for educational and research purposes.
 
-If you use, reference, or build upon this implementation in academic work, provide appropriate attribution to the original author and dissertation.
+If you use, reference, or build upon this implementation in academic work, provide appropriate attribution to the original author and dissertation. Since this code is publicly shown, and AI tools exist, you *will* get flagged for plagiarism , if not properly referencing the source. 
 
 Do not present this implementation, or substantial portions of it, as your own original work.
 
