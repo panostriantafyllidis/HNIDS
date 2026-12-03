@@ -23,6 +23,8 @@ If you use, reference, or build upon this implementation in academic work, provi
 
 Do not present this implementation, or substantial portions of it, as your own original work. You have been warned :) 
 
+Copyright (c) 2024 Panagiotis Triantafyllidis
+
 ## Overview
 
 This project aims to develop a Hybrid Intrusion Detection System (HIDS) that combines the strengths of Signature-based IDS (SIDS) and Anomaly-based IDS (AIDS) to provide robust network security.
